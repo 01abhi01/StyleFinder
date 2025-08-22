@@ -1,0 +1,587 @@
+[
+  {
+    "product_id": "hm_a5a6badb",
+    "title": "H&M Fashion Item 1",
+    "description": "Trendy H&M item from category women",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "women",
+    "price": 19.99,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_0.jpg"
+    ],
+    "product_url": "https://www2.hm.com/women/item-0",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_fcdf1d8e",
+    "title": "H&M Fashion Item 2",
+    "description": "Trendy H&M item from category women",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "women",
+    "price": 27.99,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_1.jpg"
+    ],
+    "product_url": "https://www2.hm.com/women/item-1",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_c8cb5771",
+    "title": "H&M Fashion Item 3",
+    "description": "Trendy H&M item from category women",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "women",
+    "price": 35.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_2.jpg"
+    ],
+    "product_url": "https://www2.hm.com/women/item-2",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_de3ef88a",
+    "title": "H&M Fashion Item 4",
+    "description": "Trendy H&M item from category women",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "women",
+    "price": 43.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_3.jpg"
+    ],
+    "product_url": "https://www2.hm.com/women/item-3",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_c5f129f3",
+    "title": "H&M Fashion Item 5",
+    "description": "Trendy H&M item from category women",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "women",
+    "price": 51.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_4.jpg"
+    ],
+    "product_url": "https://www2.hm.com/women/item-4",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_ad9855f0",
+    "title": "H&M Fashion Item 1",
+    "description": "Trendy H&M item from category men",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "men",
+    "price": 19.99,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_0.jpg"
+    ],
+    "product_url": "https://www2.hm.com/men/item-0",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_102bdf20",
+    "title": "H&M Fashion Item 2",
+    "description": "Trendy H&M item from category men",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "men",
+    "price": 27.99,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_1.jpg"
+    ],
+    "product_url": "https://www2.hm.com/men/item-1",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_9ee5ba93",
+    "title": "H&M Fashion Item 3",
+    "description": "Trendy H&M item from category men",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "men",
+    "price": 35.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_2.jpg"
+    ],
+    "product_url": "https://www2.hm.com/men/item-2",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_6e94e273",
+    "title": "H&M Fashion Item 4",
+    "description": "Trendy H&M item from category men",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "men",
+    "price": 43.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_3.jpg"
+    ],
+    "product_url": "https://www2.hm.com/men/item-3",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_39adccc3",
+    "title": "H&M Fashion Item 5",
+    "description": "Trendy H&M item from category men",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "men",
+    "price": 51.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_4.jpg"
+    ],
+    "product_url": "https://www2.hm.com/men/item-4",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_532bcb78",
+    "title": "H&M Fashion Item 1",
+    "description": "Trendy H&M item from category kids",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "kids",
+    "price": 19.99,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_0.jpg"
+    ],
+    "product_url": "https://www2.hm.com/kids/item-0",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_150ad85f",
+    "title": "H&M Fashion Item 2",
+    "description": "Trendy H&M item from category kids",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "kids",
+    "price": 27.99,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_1.jpg"
+    ],
+    "product_url": "https://www2.hm.com/kids/item-1",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_4b7ea57a",
+    "title": "H&M Fashion Item 3",
+    "description": "Trendy H&M item from category kids",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "kids",
+    "price": 35.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_2.jpg"
+    ],
+    "product_url": "https://www2.hm.com/kids/item-2",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_c2e49cf6",
+    "title": "H&M Fashion Item 4",
+    "description": "Trendy H&M item from category kids",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "kids",
+    "price": 43.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_3.jpg"
+    ],
+    "product_url": "https://www2.hm.com/kids/item-3",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  },
+  {
+    "product_id": "hm_abc1a207",
+    "title": "H&M Fashion Item 5",
+    "description": "Trendy H&M item from category kids",
+    "brand": "H&M",
+    "category": "fashion",
+    "subcategory": "kids",
+    "price": 51.989999999999995,
+    "currency": "USD",
+    "availability": true,
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "materials": [
+      "cotton",
+      "viscose"
+    ],
+    "image_urls": [
+      "https://lp2.hm.com/hmgoepprod/item_4.jpg"
+    ],
+    "product_url": "https://www2.hm.com/kids/item-4",
+    "sku": null,
+    "rating": null,
+    "review_count": null,
+    "style_tags": [
+      "trendy",
+      "affordable"
+    ],
+    "season": "spring",
+    "collection": null
+  }
+]
